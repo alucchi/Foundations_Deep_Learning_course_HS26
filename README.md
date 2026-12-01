@@ -65,8 +65,8 @@ Please read the [first chapter](lecture_notes/lecture_notes.pdf) of the notes to
 
 Note the following split:
 - 15% continuous assessment (short exercises and Q&As given during exercise classes, Grading: Best 3/6 normalized)
-- 25% mid-term exam (written). Preliminary date: during exercise session on Thursday, October 29, 2026
-- 25% project (write-up and presentation (for bonus))
+- 25% mid-term exam (written). Date: Thursday, October 29, 2026 (during the exercise session)
+- 25% project (write-up and presentation)
 - 35% written exam (written)
 
 
