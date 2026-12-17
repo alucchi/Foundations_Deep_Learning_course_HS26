@@ -37,7 +37,7 @@ Please read the [first chapter](lecture_notes/lecture_notes.pdf) of the notes to
 | 9       | 11/11/2026 | Wednesday | Reinforcement Learning                                     |[Slides 7](lecture_slides/slides7_reinforcement_learning.pdf) |           
 | 10      | 18/11/2026 | Wednesday | Adversarial Examples                                       |[Slides 8](lecture_slides/slides8_adversarial.pdf)  |           
 | 11      | 25/11/2026 | Wednesday | Generalization I (Lecturer: Francesco Scala)               |[Slides 9](lecture_slides/slides9_generalization.pdf) |           
-| 12      | 02/12/2026 | Wednesday | Generalization II (Lecturer: Francesco Scala)              |[Slides 10](lecture_slides/slides10_generalization_pac.pdf)|
+| 12      | 02/12/2026 | Wednesday | Generalization II (Lecturer: Francesco Scala)              |[Slides 10](lecture_slides/slides10_generalization_2.pdf)|
 | 13      | 09/12/2026 | Wednesday | No lecture                                                 | | 
 | 14      | 16/12/2026 | Wednesday | Exam review                                                | | 
 
